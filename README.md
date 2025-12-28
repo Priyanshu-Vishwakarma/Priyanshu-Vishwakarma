@@ -7,7 +7,7 @@ Building scalable full-stack systems with Next.js, React, Node.js, MongoDB, and 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshuvishwakarma504@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/xavier_18/)
 [![GeeksforGeeks](https://img.shields.io/badge/GFG-2F8D46?logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/priyanshuvishpfgx)
-[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@PriyanshuVishwakarma)
+
 
 
 
